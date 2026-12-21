@@ -1,3 +1,4 @@
-env
-venv
-__pycache__
+# 运行时配置，含真实凭据与个人信息，严禁提交
+config.json
+*.local.json
+.env
