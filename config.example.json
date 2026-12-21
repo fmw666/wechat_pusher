@@ -1,0 +1,19 @@
+{
+  "app_id": "wx<your_appid_here>",
+  "app_secret": "<your_app_secret_here>",
+  "template_id": "<your_template_id_here>",
+  "users": [
+    "<subscriber_openid_here>"
+  ],
+  "birthday1": {
+    "name": "<name_here>",
+    "birthday": "1990-01-01"
+  },
+  "birthday2": {
+    "name": "<name_here>",
+    "birthday": "1990-01-01"
+  },
+  "love_date": "2020-01-01",
+  "separate_date": "",
+  "meet_date": "2019-01-01"
+}
